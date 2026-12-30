@@ -1,0 +1,19 @@
+# Remove kernel debugger & heavy tracing/profiling enabled in bcm2711_defconfig
+# CONFIG_KGDB is not set
+# CONFIG_KGDB_KDB is not set
+# CONFIG_KDB_KEYBOARD is not set
+# CONFIG_FTRACE is not set
+# CONFIG_FUNCTION_TRACER is not set
+# CONFIG_FUNCTION_PROFILER is not set
+# CONFIG_STACK_TRACER is not set
+# CONFIG_SCHED_TRACER is not set
+# CONFIG_FTRACE_SYSCALLS is not set
+# CONFIG_BLK_DEV_IO_TRACE is not set
+# CONFIG_LATENCYTOP is not set
+# CONFIG_KPROBES is not set
+
+# Remove Pi 4 / Pi 5 hardware that does not exist on Zero 2 W
+# CONFIG_PCI is not set
+# CONFIG_BCMGENET is not set
+# CONFIG_MACB is not set
+# CONFIG_FIRMWARE_RP1 is not set
