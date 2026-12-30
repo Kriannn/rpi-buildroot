@@ -7,6 +7,4 @@ disable_overscan=1
 
 gpu_mem=64
 
-dtoverlay=miniuart-bt
-
 arm_64bit=1
